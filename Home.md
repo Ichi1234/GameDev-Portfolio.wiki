@@ -15,6 +15,5 @@ This wiki contains project documents for all things related to Game Developer Po
 - [[Installation Guide]]
 - [[Software Architecture Document]]
 - [[Design documents]]
-- [[Style guide]]
 - [[Branching guidelines]]
 - [[User stories]]
