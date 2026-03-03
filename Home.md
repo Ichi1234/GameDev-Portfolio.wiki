@@ -4,8 +4,8 @@
 
 This wiki serves to inform users about:
 - What Game Developer Portfolio & Distribution Platform is for
-- How to run KU-Seek and install required software
-- How to use KU-Seek and its features
+- How to run Game Developer Portfolio & Distribution Platform and install required software
+- How to use Game Developer Portfolio & Distribution Platform and its features
 
 ## Project Documents
 
