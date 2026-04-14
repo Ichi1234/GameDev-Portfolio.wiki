@@ -1,4 +1,4 @@
-This document is a coding guideline for the KU-Vein project to ensure consistency and maintainability.
+This document is a coding guideline for this project to ensure consistency and maintainability.
 
 ## Naming Convention
 
