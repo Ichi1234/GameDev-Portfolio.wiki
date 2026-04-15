@@ -12,7 +12,7 @@ This wiki serves to inform users about:
 This wiki contains project documents for all things related to Game Developer Portfolio & Distribution Platform
 
 ### List of project documents:
-- [Installation Guide](../INSTALLATION.md)
+- [Installation Guide](https://github.com/Ichi1234/GameDev-Portfolio/blob/main/INSTALLATION.md)
 - [[Design documents]]
 - [[Branching guidelines]]
 - [[User stories]]
